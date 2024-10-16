@@ -33,13 +33,13 @@ Les utilisateurs finaux du système seront :
 clients, et noter les commandes.
 6. Demandes fonctionnelles
 Les principales fonctionnalités demandées sont :
-1. Gestion des réservations : Prendre, modifier, annuler des réservations via un formulaire simple.
-2. Plan de salle visuel en temps réel : Disposer d'un plan visuel qui montre les statuts des tables
+6.1. Gestion des réservations : Prendre, modifier, annuler des réservations via un formulaire simple.
+6.2. Plan de salle visuel en temps réel : Disposer d'un plan visuel qui montre les statuts des tables
 (libre, réservée, occupée, en nettoyage).
-3. Fusion de tables : Possibilité de combiner plusieurs tables pour accueillir des groupes.
-4. Gestion des commandes : Saisie rapide des commandes liées à chaque table, suivi de l'état des
+6.3. Fusion de tables : Possibilité de combiner plusieurs tables pour accueillir des groupes.
+6.4. Gestion des commandes : Saisie rapide des commandes liées à chaque table, suivi de l'état des
 commandes (en préparation, prête à servir).
-5. Sauvegarde automatique : Sauvegarde régulière des données pour éviter toute perte
+6.5. Sauvegarde automatique : Sauvegarde régulière des données pour éviter toute perte
 d'informations.
-6. Statistiques : Accès aux statistiques sur le nombre de clients, le taux d'occupation des tables, et
+6.6. Statistiques : Accès aux statistiques sur le nombre de clients, le taux d'occupation des tables, et
 les plats les plus commandés.
