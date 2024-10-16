@@ -1,6 +1,3 @@
-Cahier des Charges - La Bonne Fourchette
-Zebiri Saad Benjamin Wera et Akbar Nzeyimana
-2TLM2-10
 1. Présentation du client
 Le client est "La Bonne Fourchette", un restaurant dirigé par Gaston Gourmet. Le restaurant est
 spécialisé dans une cuisine raffinée et souhaite offrir une expérience client fluide et sans accroc.
