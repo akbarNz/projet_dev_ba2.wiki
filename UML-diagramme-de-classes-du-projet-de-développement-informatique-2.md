@@ -1,1 +1,1 @@
-En cliquant sur ce lien vous serez rediriger vers le [diagramme de classe Artefile](https://app.diagrams.net/?libs=general;uml#HakbarNz%2Fprojet_dev_ba2%2Fmain%2Fartefile_uml.drawio#%7B%22pageId%22%3A%22C5RBs43oDa-KdzZeNtuy%22%7D)
+En cliquant sur ce lien vous serez rediriger vers le [diagramme de classe Artefile](https://viewer.diagrams.net/?tags=%7B%7D&lightbox=1&highlight=0000ff&edit=_blank&layers=1&nav=1&title=artefile_uml.drawio#Uhttps%3A%2F%2Fraw.githubusercontent.com%2FakbarNz%2Fprojet_dev_ba2%2Fmain%2Fartefile_uml.drawio)
