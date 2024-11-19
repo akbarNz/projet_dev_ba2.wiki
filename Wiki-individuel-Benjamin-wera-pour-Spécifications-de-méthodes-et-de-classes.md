@@ -53,3 +53,5 @@ def trouver_artiste_par_nom(artistes, identite):
     Returns:
     Artiste or None: L'instance de l'artiste si trouvé, sinon None.
     """
+
+Réaliser avec l'aide de chatgpt
