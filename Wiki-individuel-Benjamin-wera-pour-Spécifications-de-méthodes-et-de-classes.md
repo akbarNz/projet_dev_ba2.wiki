@@ -61,17 +61,17 @@ class Collection:
         - Ne lève aucune exception explicitement.
         """
 
-def trouver_artiste_par_nom(artistes, identite):
-    """
-    Recherche un artiste dans une liste par son nom complet.
+    def trouver_artiste_par_nom(artistes, identite):
+        """
+        Recherche un artiste dans une liste par son nom complet.
 
-    PRE:
-    - artistes (list): La liste des instances d'Artiste.
-    - identite (str): Le nom complet de l'artiste recherché.
+        PRE:
+        - artistes (list): La liste des instances d'Artiste.
+        - identite (str): Le nom complet de l'artiste recherché.
 
-    POST:
-    - Artiste or None: L'instance de l'artiste si trouvé, sinon None.
+        POST:
+        - Artiste or None: L'instance de l'artiste si trouvé, sinon None.
 
-    RAISES:
-    - Ne lève aucune exception explicitement.
-    """
+        RAISES:
+        - Ne lève aucune exception explicitement.
+        """
