@@ -1,57 +1,62 @@
-class Artiste:
-    ...
+Classe Artiste
+_convertir_date(date_str)
+Description
+Convertit une chaîne de caractères en un objet datetime.
 
-    def _convertir_date(self, date_str):
-        """
-        Convertit une chaîne de caractères en un objet datetime.
+Préconditions (PRE)
 
-        Parameters:
-        date_str (str): La date en format "AAAA-MM-JJ".
+date_str : chaîne de caractères au format AAAA-MM-JJ.
+Postconditions (POST)
 
-        Returns:
-        datetime or None: La date convertie en objet datetime si le format est correct, sinon None.
-        """
+Retourne un objet datetime si la chaîne est au format valide.
+Retourne None si le format est invalide.
+Exceptions (RAISES)
 
-    def __str__(self):
-        """
-        Génère une représentation textuelle de l'artiste.
+Affiche un message d'erreur si le format est incorrect.
+__str__()
+Description
+Génère une représentation textuelle de l'artiste.
 
-        Returns:
-        str: Une chaîne de caractères avec le nom de l'artiste et une brève biographie.
-        """
+Préconditions (PRE)
 
-class Collection:
-    ...
+Aucune condition préalable.
+Postconditions (POST)
 
-    def ajouter_oeuvre(self, oeuvre):
-        """
-        Ajoute une œuvre à la collection.
+Retourne une chaîne contenant le nom de l'artiste et une brève biographie.
 
-        Parameters:
-        oeuvre (Oeuvre): L'instance de l'œuvre à ajouter.
+Classe Collection
+ajouter_oeuvre(oeuvre)
+Description
+Ajoute une œuvre à la collection.
 
-        Returns:
-        None
-        """
+Préconditions (PRE)
 
-    def __str__(self):
-        """
-        Génère une représentation textuelle de la collection et liste les œuvres contenues.
+oeuvre : instance de la classe Oeuvre.
+Postconditions (POST)
 
-        Returns:
-        str: Une chaîne de caractères décrivant le nom de la collection et les titres des œuvres qu'elle contient.
-        """
+Ajoute l'œuvre spécifiée à la liste des œuvres de la collection.
 
-def trouver_artiste_par_nom(artistes, identite):
-    """
-    Recherche un artiste dans une liste par son nom complet.
+__str__()
+Description
+Génère une représentation textuelle de la collection.
 
-    Parameters:
-    artistes (list): La liste des instances d'Artiste.
-    identite (str): Le nom complet de l'artiste recherché.
+Préconditions (PRE)
 
-    Returns:
-    Artiste or None: L'instance de l'artiste si trouvé, sinon None.
-    """
+Aucune condition préalable.
+Postconditions (POST)
 
-Réaliser avec l'aide de chatgpt
+Retourne une chaîne contenant le nom de la collection et les titres des œuvres qu'elle contient.
+
+Fonction trouver_artiste_par_nom
+trouver_artiste_par_nom(artistes, identite)
+Description
+Recherche un artiste dans une liste par son nom complet.
+
+Préconditions (PRE)
+
+artistes : liste d'instances de la classe Artiste.
+identite : chaîne de caractères représentant le nom complet de l'artiste.
+Postconditions (POST)
+
+Retourne l'instance de l'artiste si trouvé.
+Retourne None si aucun artiste correspondant n'est trouvé.
