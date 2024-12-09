@@ -45,3 +45,24 @@
         RAISES:
         - Ne lève aucune exception explicitement.
         """
+
+
+def charger_donnees(fichier):
+    """
+    Charge les données à partir d'un fichier JSON et retourne des objets Artiste, Oeuvre, et Collection.
+
+    PRE :
+    - `fichier` doit être une chaîne de caractères représentant un chemin valide vers un fichier JSON.
+    - Le fichier doit contenir les clés suivantes : "artistes", "oeuvres", "collections".
+
+    POST : Retourne un tuple contenant trois listes :
+        - Une liste d'objets Artiste.
+        - Une liste d'objets Oeuvre, liés aux artistes.
+        - Une liste d'objets Collection, liées aux œuvres.
+
+    RAISES :
+    - FileNotFoundError : Si le fichier n'est pas trouvé, retourne `([], [], [])`.
+    - json.JSONDecodeError : Si le fichier n'est pas un JSON valide, une exception peut être levée.
+    - KeyError : Si des clés attendues manquent dans le fichier JSON, une exception peut être levée.
+    - AttributeError : Si les méthodes `from_dict` des classes concernées ne sont pas définies correctement.
+    """
