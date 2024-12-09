@@ -59,6 +59,3 @@ Charge les données à partir d'un fichier JSON et retourne des objets `Artiste`
 
 - **Exceptions :**
   - `FileNotFoundError` : Si le fichier n'est pas trouvé, retourne `([], [], [])`.
-  - `json.JSONDecodeError` : Si le fichier n'est pas un JSON valide, une exception peut être levée.
-  - `KeyError` : Si des clés attendues manquent dans le fichier JSON, une exception peut être levée.
-  - `AttributeError` : Si les méthodes `from_dict` des classes concernées ne sont pas définies correctement.
