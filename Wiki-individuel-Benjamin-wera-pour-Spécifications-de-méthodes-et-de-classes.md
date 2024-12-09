@@ -59,3 +59,20 @@ Charge les données à partir d'un fichier JSON et retourne des objets `Artiste`
 
 - **Exceptions :**
   - `FileNotFoundError` : Si le fichier n'est pas trouvé, retourne `([], [], [])`.
+
+#### gerer_collection(artistes, oeuvres, collections)
+Gère une collection existante ou en crée une nouvelle, puis permet l’ajout interactif d’œuvres à cette collection.
+
+- **Préconditions :**
+  - `artistes` (list) : Liste des instances d'`Artiste`.
+  - `oeuvres` (list) : Liste des instances d'`Oeuvre`.
+  - `collections` (list) : Liste des instances de `Collection`.
+
+- **Postconditions :**
+  - Si une collection portant le nom donné existe, elle est affichée et peut être modifiée.
+  - Si une collection portant le nom donné n'existe pas, elle est créée et ajoutée à la liste des collections.
+  - Les œuvres sélectionnées sont ajoutées à la collection.
+
+- **Exceptions :**
+  - `AttributeError` : Peut être levée si la méthode `ajouter_oeuvre` n’est pas définie correctement sur l’objet `Collection`.
+  - `ValueError` : Levée si une entrée utilisateur est invalide.
