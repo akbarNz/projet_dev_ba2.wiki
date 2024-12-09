@@ -60,6 +60,8 @@ Charge les données à partir d'un fichier JSON et retourne des objets `Artiste`
 - **Exceptions :**
   - `FileNotFoundError` : Si le fichier n'est pas trouvé, retourne `([], [], [])`.
 
+---
+
 #### gerer_collection(artistes, oeuvres, collections)
 Gère une collection existante ou en crée une nouvelle, puis permet l’ajout interactif d’œuvres à cette collection.
 
