@@ -16,19 +16,6 @@ class Artiste:
         - Affiche un message d'erreur si le format est incorrect.
         """
 
-    def __str__(self):
-        """
-        Génère une représentation textuelle de l'artiste.
-
-        PRE:
-        - Aucune condition préalable.
-
-        POST:
-        - str: Une chaîne de caractères avec le nom de l'artiste et une brève biographie.
-
-        RAISES:
-        - Ne lève aucune exception explicitement.
-        """
 
 class Collection:
     ...
@@ -47,19 +34,6 @@ class Collection:
         - Ne lève aucune exception explicitement.
         """
 
-    def __str__(self):
-        """
-        Génère une représentation textuelle de la collection et liste les œuvres contenues.
-
-        PRE:
-        - Aucune condition préalable.
-
-        POST:
-        - str: Une chaîne de caractères décrivant le nom de la collection et les titres des œuvres qu'elle contient.
-
-        RAISES:
-        - Ne lève aucune exception explicitement.
-        """
 
     def trouver_artiste_par_nom(artistes, identite):
         """
