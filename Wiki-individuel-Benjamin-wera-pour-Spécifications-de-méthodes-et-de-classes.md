@@ -1,5 +1,3 @@
-class Artiste:
-    ...
 
     def _convertir_date(self, date_str):
         """
@@ -17,8 +15,6 @@ class Artiste:
         """
 
 
-class Collection:
-    ...
 
     def ajouter_oeuvre(self, oeuvre):
         """
