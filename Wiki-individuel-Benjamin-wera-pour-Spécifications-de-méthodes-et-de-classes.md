@@ -1,69 +1,57 @@
+_convertir_date(self, date_str)
+Convertit une chaîne de caractères en un objet datetime.
 
-    def _convertir_date(self, date_str):
-...
-        """
-        Convertit une chaîne de caractères en un objet datetime.
+Préconditions :
 
-        PRE:
-        - date_str (str): La date en format "AAAA-MM-JJ".
+date_str (str) : La date au format "AAAA-MM-JJ".
+Postconditions :
 
-        POST:
-        - datetime or None: La date convertie en objet datetime si le format est correct.
-        - None si le format est invalide.
+Retourne un objet datetime si le format est correct.
+Retourne None si le format est invalide.
+Exceptions :
 
-        RAISES:
-        - Affiche un message d'erreur si le format est incorrect.
-        """
+Affiche un message d'erreur si le format est incorrect.
+ajouter_oeuvre(self, oeuvre)
+Ajoute une œuvre à la collection.
 
+Préconditions :
 
+oeuvre (Oeuvre) : L'instance de l'œuvre à ajouter.
+Postconditions :
 
-    def ajouter_oeuvre(self, oeuvre):
-        """
-        Ajoute une œuvre à la collection.
+Ajoute l'œuvre à la liste des œuvres de la collection.
+Exceptions :
 
-        PRE:
-        - oeuvre (Oeuvre): L'instance de l'œuvre à ajouter.
+Ne lève aucune exception explicitement.
+trouver_artiste_par_nom(artistes, identite)
+Recherche un artiste dans une liste par son nom complet.
 
-        POST:
-        - None: Ajoute l'œuvre à la liste des œuvres de la collection.
+Préconditions :
 
-        RAISES:
-        - Ne lève aucune exception explicitement.
-        """
+artistes (list) : La liste des instances d'Artiste.
+identite (str) : Le nom complet de l'artiste recherché.
+Postconditions :
 
+Retourne l'instance de l'artiste si trouvé, sinon None.
+Exceptions :
 
-    def trouver_artiste_par_nom(artistes, identite):
-        """
-        Recherche un artiste dans une liste par son nom complet.
+Ne lève aucune exception explicitement.
+charger_donnees(fichier)
+Charge les données à partir d'un fichier JSON et retourne des objets Artiste, Oeuvre, et Collection.
 
-        PRE:
-        - artistes (list): La liste des instances d'Artiste.
-        - identite (str): Le nom complet de l'artiste recherché.
+Préconditions :
 
-        POST:
-        - Return L'instance de l'artiste si trouvé, sinon None.
+fichier : Doit être une chaîne de caractères représentant un chemin valide vers un fichier JSON.
+Le fichier doit contenir les clés suivantes : "artistes", "oeuvres", "collections".
+Postconditions :
 
-        RAISES:
-        - Ne lève aucune exception explicitement.
-        """
+Retourne un tuple contenant trois listes :
+Une liste d'objets Artiste.
+Une liste d'objets Oeuvre, liés aux artistes.
+Une liste d'objets Collection, liées aux œuvres.
+Exceptions :
 
-
-def charger_donnees(fichier):
-    """
-    Charge les données à partir d'un fichier JSON et retourne des objets Artiste, Oeuvre, et Collection.
-
-    PRE :
-    - `fichier` doit être une chaîne de caractères représentant un chemin valide vers un fichier JSON.
-    - Le fichier doit contenir les clés suivantes : "artistes", "oeuvres", "collections".
-
-    POST : Retourne un tuple contenant trois listes :
-        - Une liste d'objets Artiste.
-        - Une liste d'objets Oeuvre, liés aux artistes.
-        - Une liste d'objets Collection, liées aux œuvres.
-
-    RAISES :
-    - FileNotFoundError : Si le fichier n'est pas trouvé, retourne `([], [], [])`.
-    - json.JSONDecodeError : Si le fichier n'est pas un JSON valide, une exception peut être levée.
-    - KeyError : Si des clés attendues manquent dans le fichier JSON, une exception peut être levée.
-    - AttributeError : Si les méthodes `from_dict` des classes concernées ne sont pas définies correctement.
-    """
+FileNotFoundError : Si le fichier n'est pas trouvé, retourne ([], [], []).
+json.JSONDecodeError : Si le fichier n'est pas un JSON valide, une exception peut être levée.
+KeyError : Si des clés attendues manquent dans le fichier JSON, une exception peut être levée.
+AttributeError : Si les méthodes from_dict des classes concernées ne sont pas définies correctement.
