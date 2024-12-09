@@ -44,7 +44,7 @@ class Collection:
         - identite (str): Le nom complet de l'artiste recherché.
 
         POST:
-        - Artiste or None: L'instance de l'artiste si trouvé, sinon None.
+        - Return L'instance de l'artiste si trouvé, sinon None.
 
         RAISES:
         - Ne lève aucune exception explicitement.
