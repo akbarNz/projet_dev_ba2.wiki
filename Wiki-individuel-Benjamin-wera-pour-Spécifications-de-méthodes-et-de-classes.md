@@ -1,5 +1,6 @@
 
     def _convertir_date(self, date_str):
+...
         """
         Convertit une chaîne de caractères en un objet datetime.
 
