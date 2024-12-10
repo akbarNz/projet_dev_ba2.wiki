@@ -17,7 +17,7 @@ Convertit une chaîne de caractères en un objet datetime.
 Ajoute une œuvre à la collection.
 
 - **Préconditions :**
-  - `oeuvre` (Oeuvre) : L'instance de l'œuvre à ajouter.
+  - `oeuvre` (Oeuvre) : L'instance de l'œuvre à ajouter. L'oeuvre ne doit pas doit déjà exister 
 
 - **Postconditions :**
   - Ajoute l'œuvre à la liste des œuvres de la collection.
