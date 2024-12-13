@@ -29,7 +29,19 @@ Une **exposition** est définie par :
 - Une **collection temporaire**, composée des œuvres sélectionnées de la collection globale en fonction du thème.
 
 ---
+Voici la section ajoutée :
 
+---
+
+## Gestionnaire
+
+La **gestionnaire**, Madame Artéphile, est responsable de :
+
+- La **gestion de la collection globale**, comprenant toutes les œuvres de sa collection personnelle.  
+- La **gestion de la liste des artistes**, en veillant à ce que chaque artiste ait une identité unique et soit associé à ses œuvres.  
+- La **gestion des expositions**, incluant la création et l’organisation des collections temporaires liées aux thèmes définis.
+
+Madame Artéphile joue un rôle central dans la supervision et l’organisation de toutes les activités liées à sa collection et à ses événements artistiques.
 ## Gestion des Artistes
 
 - La liste des artistes comprend tous les artistes ayant une ou plusieurs œuvres dans la collection globale.
