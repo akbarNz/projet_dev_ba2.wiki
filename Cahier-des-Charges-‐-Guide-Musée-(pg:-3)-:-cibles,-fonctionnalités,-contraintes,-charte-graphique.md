@@ -1,11 +1,52 @@
 # 5. Cible / Utilisateurs
 Madame Artéphile est l'unique utilisatrice directe du programme. Ses invités bénéficieront indirectement du système lors des visites privées organisées par la cliente.
 # 6. Demandes fonctionnelles
-- Ajouter des œuvres d’art avec des informations complètes (titre, artiste, histoire, année, courant).
-- Ajouter des artistes avec des informations complètes (nom, prénom, biographie, date de naissance, date de décès)
-- Organiser des collections selon divers critères (artistes, mouvements, siècle, ...).
-- Créer expositions basée sur des collections (Par exemple on va faire une exposition sur un courant spécifique comme le cubisme pour ses amis qui dure 2 jours).
-- Suivre des statistiques sur la collection (nombre d’œuvres, artistes, nombres d'oeuvres par artiste).
+
+## Collections
+
+Une **collection** est un ensemble d'œuvres. On distingue deux types de collections :
+
+1. **Collection globale** :  
+   Représente l’ensemble des œuvres possédées par Madame Artéphile. Cette collection est créée à partir d'un fichier contenant les informations sur les œuvres et leurs artistes.
+
+2. **Collection temporaire** :  
+   Une collection dédiée à une exposition limitée dans le temps. Elle est dérivée de la collection globale à partir des critères définis par le thème de l'exposition.
+
+### Caractéristiques des Œuvres
+
+- Une œuvre n'existe qu'une seule fois dans la collection.  
+- Chaque œuvre est associée à un artiste, qui doit exister ou être créé avant l’ajout de l’œuvre.
+
+---
+
+## Expositions
+
+Une **exposition** est définie par :
+
+- Un **nom**.
+- Un **thème**, basé sur des critères comme les artistes ou les courants artistiques.
+- Une **durée**, qui limite la période de présentation.
+- Une **collection temporaire**, composée des œuvres sélectionnées de la collection globale en fonction du thème.
+
+---
+
+## Gestion des Artistes
+
+- La liste des artistes comprend tous les artistes ayant une ou plusieurs œuvres dans la collection globale.
+- Un artiste est unique dans cette liste ; lors de l’ajout d'une œuvre, l’identité de l’artiste est vérifiée. Si l’artiste n'existe pas, il est créé.
+
+---
+
+## Règles de Gestion
+
+1. Une œuvre n'existe pas en dehors d’une collection.  
+   La suppression d’une collection entraîne la suppression de toutes les œuvres qu’elle contient.
+
+2. Un artiste n'existe pas en dehors de la liste des artistes.  
+   La suppression de cette liste supprime tous les artistes.
+
+3. Un artiste ne peut être supprimé que s'il ne possède plus d'œuvres dans la collection (toutes ses œuvres doivent avoir été supprimées au préalable).
+
 # 7. Contraintes
 - Simplicité d'utilisation avec une interface intuitive.- Fonctionnement hors ligne sans dépendance à Internet.- Compatibilité multiplateforme (Windows et macOS).- Performance optimale pour une grande collection d’œuvres.
 # 8. Charte graphique / ergonomie
