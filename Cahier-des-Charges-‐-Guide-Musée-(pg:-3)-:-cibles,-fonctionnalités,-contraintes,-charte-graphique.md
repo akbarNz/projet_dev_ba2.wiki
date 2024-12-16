@@ -4,12 +4,10 @@ Madame Artéphile est l'unique utilisatrice directe du programme. Ses invités b
 
 ## Collections
 
-Une **collection** est un ensemble d'œuvres. On distingue deux types de collections :
+Une **collection** est un ensemble d'œuvres.:
 
-1. **Collection globale** :  
-   Représente l’ensemble des œuvres possédées par Madame Artéphile. Cette collection est créée à partir d'un fichier contenant les informations sur les œuvres et leurs artistes.
 
-2. **Collection temporaire** :  
+1. **Collection temporaire** :  
    Une collection dédiée à une exposition limitée dans le temps. Elle est dérivée de la collection globale à partir des critères définis par le thème de l'exposition.
 
 ### Caractéristiques des Œuvres
